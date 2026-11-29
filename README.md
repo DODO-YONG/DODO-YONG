@@ -81,18 +81,18 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Nov 23 – Nov 29: New Service Launch and Establishment of AI Collaboration Workflows** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-11-23)
-> Delivered a new information web service for native English teachers from concept to production launch.  
-> Enhanced administrative capabilities for the existing network learning platform and initiated global mobile app testing.  
-> Formulated multi-AI collaboration protocols and automated work logs and daily reporting emails.  
+**Week of Nov 23 – Nov 29: Android App Testing, New Service Planning & Deployment** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-11-23)
+> Improved and deployed admin dashboard features and loading screens for TRACER, a network learning platform.  
+> Published Android app Tracer Route v1.1 to the store and ran a closed test.  
+> Prototyped and paused a dating app, then planned and deployed a new community site for native English teachers.  
 
 | Date | Highlights | Commits |
 |---|---|---|
+| [Nov 29](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-29) | Refined features so users can explore the English learning app without logging in.<br><sub>SHADOW</sub> | 2 |
 | [Nov 28](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-28) | Polished features for the native English teacher app and paused dating app operations.<br><sub>Native English Teacher App, say when (dating app)</sub> | 19 |
 | [Nov 27](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-27) | Built community spaces and review features for the native English teacher app and refined usability.<br><sub>Native English Teacher App, Workshop & Wiki, TRACER</sub> | 43 |
 | [Nov 26](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-26) | Planned and completed the initial deployment of an academy review web service for native English teachers.<br><sub>Midnight Run Korea, Workshop & Wiki, Tracer Route</sub> | 62 |
 | [Nov 25](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-25) | Streamlined task automation and backups, and launched closed testing for a new app version.<br><sub>Workshop & Wiki, Tracer Route</sub> | 26 |
-| [Nov 24](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-24) | Named the dating app 'say when', completed web deployment, and tested user signups.<br><sub>say when (dating app), Workshop & Wiki</sub> | 55 |
 
 <sub>Updated automatically every night from my commit history · [full journal →](https://dodo-yong.github.io/Obsidian/journal/?lang=en)</sub>
 <!-- journal:end -->
