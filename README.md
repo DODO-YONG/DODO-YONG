@@ -88,18 +88,18 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Nov 30 – Dec 6: Refined Teacher App Search & Reviews and Cleaned Up Workshop** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-11-30)
-> Registered the native English teacher app with Google and Bing for search visibility and opened review previews to logged-out visitors.  
-> Established tags for quick review writing and a correction request policy, and split the landing page and intro menus for readability.  
-> Cleaned up finished experiments and unused pages to lighten workspace rules, and updated the automated log summary model and profile career overview.  
+**Week of Nov 30 – Dec 6: Launch Preparation for the Native English Teacher App and Workspace Cleanup** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-11-30)
+> Focused on refining Midnight Run Korea ahead of its public launch and promotion, including search engine registration, guest previews, info pages, and the sign-up flow.  
+> Established policies for correction requests and review publishing, and wrapped up by testing the sign-up and automatic approval flow with a real account.  
+> Cleaned up the shared workspace and wiki by clearing completed experiment files and updating rules, the profile, and the automated reporting AI model.  
 
 | Date | Highlights | Commits |
 |---|---|---|
+| [Dec 3](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-03) | Refined intro copy and promotional drafts for the native-speaking teacher app and verified the sign-up flow.<br><sub>Midnight Run Korea</sub> | 7 |
 | [Dec 2](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-02) | Designed Midnight Run Korea pages and review flows, and tidied up the workshop and profile<br><sub>Midnight Run Korea, Workshop & Wiki, TRACER</sub> | 21 |
 | [Dec 1](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-01) | Defined external post publishing rules and correction request guidelines for the native-speaking teacher app.<br><sub>Midnight Run Korea</sub> | 6 |
 | [Nov 30](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-30) | Completed search engine registration for the native English teacher app and enabled review previews for non-members.<br><sub>Midnight Run Korea</sub> | 11 |
 | [Nov 29](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-29) | Refined features so users can explore the English learning app without logging in.<br><sub>SHADOW</sub> | 2 |
-| [Nov 28](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-11-28) | Polished features for the native English teacher app and paused dating app operations.<br><sub>Native English Teacher App, say when (dating app)</sub> | 19 |
 
 <sub>Updated automatically every night from my commit history · [full journal →](https://dodo-yong.github.io/Obsidian/journal/?lang=en)</sub>
 <!-- journal:end -->
