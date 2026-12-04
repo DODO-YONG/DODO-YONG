@@ -88,10 +88,10 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Nov 30 – Dec 6: Launch Preparation for the Native English Teacher App and Workspace Cleanup** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-11-30)
-> Focused on refining Midnight Run Korea ahead of its public launch and promotion, including search engine registration, guest previews, info pages, and the sign-up flow.  
-> Established policies for correction requests and review publishing, and wrapped up by testing the sign-up and automatic approval flow with a real account.  
-> Cleaned up the shared workspace and wiki by clearing completed experiment files and updating rules, the profile, and the automated reporting AI model.  
+**Week of Nov 30 – Dec 6: Public Launch Prep for Native Teacher App & Workshop Cleanup** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-11-30)
+> Registered Midnight Run Korea with search engines and added guest previews and automatic signup approval to finish preparing for public launch.  
+> Refined the intro copy, review tags, and correction request policy, and prepared outreach drafts for communities and unions.  
+> Cleared out completed experiments and unused pages in the Workshop & Wiki, and updated the automated reporting model and public profile.  
 
 | Date | Highlights | Commits |
 |---|---|---|
