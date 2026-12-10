@@ -88,18 +88,18 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 7 – Dec 13: Midnight Run Demo Day & Operations Automation** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-07)
-> Redesigned reviews around checklists, connected a new domain, and completed the Demo Day presentation for Midnight Run Korea, an app for native English teachers.  
-> Built an automated monitoring system checking site outages every 10 minutes with messenger alerts, plus a Q&A bot with live progress indicators.  
-> Established a 4-tier personal data policy along with AI safety and coding workflow rules to operate multiple projects more safely.  
+**Week of Dec 7 – Dec 13: Demo Day Presentation & Notification Cleanup** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-07)
+> Completed signup emails, checklist-based reviews, new domain integration, and the public Demo Day presentation for Midnight Run Korea.  
+> Established coding safety rules and data privacy standards for the workshop, along with a visual diff tool and automated site monitoring.  
+> Removed the experimental Slack integration and simplified operations to receive only essential email notifications.  
 
 | Date | Highlights | Commits |
 |---|---|---|
+| [Dec 10](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-10) | Removed Slack integrations and kept only essential email notifications<br><sub>Workshop & Wiki</sub> | 6 |
 | [Dec 9](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-09) | Turned off temporary public access for Midnight Run Korea after the presentation and documented the update.<br><sub>Midnight Run Korea</sub> | 1 |
 | [Dec 8](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-08) | Connected Midnight Run Korea's new domain and finalized Demo Day presentation<br><sub>Midnight Run Korea, Workshop & Wiki</sub> | 22 |
 | [Dec 7](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-07) | Built a Slack notification and Q&A bot and redesigned the Midnight Run review screen.<br><sub>Workshop & Wiki, Midnight Run Korea</sub> | 34 |
 | [Dec 3](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-03) | Refined intro copy and promotional drafts for the native-speaking teacher app and verified the sign-up flow.<br><sub>Midnight Run Korea</sub> | 7 |
-| [Dec 2](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-02) | Designed Midnight Run Korea pages and review flows, and tidied up the workshop and profile<br><sub>Midnight Run Korea, Workshop & Wiki, TRACER</sub> | 21 |
 
 <sub>Updated automatically every night from my commit history · [full journal →](https://dodo-yong.github.io/Obsidian/journal/?lang=en)</sub>
 <!-- journal:end -->
