@@ -88,10 +88,10 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 7 – Dec 13: Demo Day Presentation & Notification Cleanup** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-07)
-> Completed signup emails, checklist-based reviews, new domain integration, and the public Demo Day presentation for Midnight Run Korea.  
-> Established coding safety rules and data privacy standards for the workshop, along with a visual diff tool and automated site monitoring.  
-> Removed the experimental Slack integration and simplified operations to receive only essential email notifications.  
+**Week of Dec 7 – Dec 13: Native-Speaker App Presentation and Simplified Notifications** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-07)
+> Redesigned the Midnight Run Korea review screen, connected a new domain, and completed the Demo Day presentation.  
+> Refined workshop safety rules covering bug reproduction and personal data protection, and built a before-and-after UI comparison tool.  
+> Removed all work messenger integrations and simplified operations to receive only essential notifications by email.  
 
 | Date | Highlights | Commits |
 |---|---|---|
