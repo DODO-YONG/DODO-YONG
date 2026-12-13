@@ -88,10 +88,10 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 7 – Dec 13: Native Teacher App Demo and Notification Simplification** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-07)
-> Redesigned the review screen of the native teacher app Midnight Run Korea around checklists and connected its new web domain.  
-> Published the demo day presentation online with smartphone remote control, completed the demo, and closed temporary public access afterward.  
-> Refined workshop safety and privacy rules and removed all Slack notifications in favor of a simpler email-based alert system.  
+**Week of Dec 7 – Dec 13: Native-Speaker App Presentation and Notification Cleanup** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-07)
+> Redesigned Midnight Run Korea reviews around checklist items, connected a new domain, and completed the Demo Day presentation.  
+> Established workspace-wide safety rules and personal data classification standards, built a before-and-after UI comparison tool, and updated the portfolio overview.  
+> Removed previously connected Slack notifications and bots, simplifying alerts so only essential updates arrive via email.  
 
 | Date | Highlights | Commits |
 |---|---|---|
