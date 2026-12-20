@@ -88,10 +88,10 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 14 – Dec 20: Correcting GitHub Profile Work History** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-14)
-> Corrected past work history details on the GitHub profile this week.  
-> Updated the SPAO job title to Floor Manager and revised the end date to October 2019.  
-> This was the only recorded task for the week, focusing solely on profile maintenance with no changes to other projects.  
+**Week of Dec 14 – Dec 20: Corrected GitHub Profile Career History** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-14)
+> Corrected past employment details on the GitHub profile for accuracy this week.  
+> Updated the job title at SPAO to Floor Manager and corrected the departure date to October 2019.  
+> No feature development or changes were recorded for other projects.  
 
 | Date | Highlights | Commits |
 |---|---|---|
