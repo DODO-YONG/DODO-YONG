@@ -88,18 +88,15 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 14 – Dec 20: Corrected GitHub Profile Career History** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-14)
-> Corrected past employment details on the GitHub profile for accuracy this week.  
-> Updated the job title at SPAO to Floor Manager and corrected the departure date to October 2019.  
-> No feature development or changes were recorded for other projects.  
+**Week of Dec 21 – Dec 27: 커밋 13건** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-21)
 
 | Date | Highlights | Commits |
 |---|---|---|
+| [Dec 21](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-21) | 커밋 13건<br><sub>작업 기록</sub> | 13 |
 | [Dec 14](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-14) | Corrected past work experience details on the GitHub profile.<br><sub>Workshop & Wiki</sub> | 1 |
 | [Dec 12](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-12) | Corrected career and sales copy on the GitHub profile for factual accuracy<br><sub>Workshop & Wiki</sub> | 2 |
 | [Dec 10](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-10) | Removed Slack integrations and kept only essential email notifications<br><sub>Workshop & Wiki</sub> | 6 |
 | [Dec 9](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-09) | Turned off temporary public access for Midnight Run Korea after the presentation and documented the update.<br><sub>Midnight Run Korea</sub> | 1 |
-| [Dec 8](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-08) | Connected Midnight Run Korea's new domain and finalized Demo Day presentation<br><sub>Midnight Run Korea, Workshop & Wiki</sub> | 22 |
 
 <sub>Updated automatically every night from my commit history · [full journal →](https://dodo-yong.github.io/Obsidian/journal/?lang=en)</sub>
 <!-- journal:end -->
