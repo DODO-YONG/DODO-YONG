@@ -88,15 +88,15 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 21 – Dec 27: 커밋 23건** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-21)
+**Week of Dec 21 – Dec 27: 커밋 27건** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-21)
 
 | Date | Highlights | Commits |
 |---|---|---|
+| [Dec 23](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-23) | 커밋 4건<br><sub>작업 기록</sub> | 4 |
 | [Dec 22](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-22) | 커밋 10건<br><sub>작업 기록</sub> | 10 |
 | [Dec 21](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-21) | 커밋 13건<br><sub>작업 기록</sub> | 13 |
 | [Dec 14](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-14) | Corrected past work experience details on the GitHub profile.<br><sub>Workshop & Wiki</sub> | 1 |
 | [Dec 12](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-12) | Corrected career and sales copy on the GitHub profile for factual accuracy<br><sub>Workshop & Wiki</sub> | 2 |
-| [Dec 10](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-10) | Removed Slack integrations and kept only essential email notifications<br><sub>Workshop & Wiki</sub> | 6 |
 
 <sub>Updated automatically every night from my commit history · [full journal →](https://dodo-yong.github.io/Obsidian/journal/?lang=en)</sub>
 <!-- journal:end -->
