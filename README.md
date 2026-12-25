@@ -88,7 +88,10 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 21 – Dec 27: 커밋 27건** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-21)
+**Week of Dec 21 – Dec 27: Completed Full-Domain CCNA Study and Practice Platform** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-21)
+> Completed theory study and practice question pages covering all 13 CCNA certification domains and connected them in a single study hub.  
+> Added foundational explanations and common pitfalls at the start of every section for beginners, and refined the layout for mobile readability.  
+> Added answer comparison, a floating reference diagram window, cross-device progress syncing, and 60 key pre-exam review questions to support realistic self-study.  
 
 | Date | Highlights | Commits |
 |---|---|---|
