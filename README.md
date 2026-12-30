@@ -88,18 +88,18 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 21 – Dec 27: Completed Full-Domain CCNA Study & Practice Site** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-21)
-> Completed a unified site bringing together theory study pages, practice questions, and check-in quizzes across all 13 CCNA networking certification domains.  
-> Filled every unit with beginner-friendly explanations and commonly confused cases, and refined the mobile layout so pages render without breaking.  
-> Added account-synced 5-week study progress across devices, along with 60 core night-before review questions and instant explanation viewing.  
+**Week of Dec 28 – Jan 3: Built a Browser-Based Server Operations Lab** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-28)
+> Created a new practice page for working with Linux directly in a web browser with no installation required.  
+> Completed 12 Linux troubleshooting labs and 4 hardware check labs, and linked reference guides accessible during exercises.  
+> Enabled an entry password and refined the layout with hover definitions for English terms to make studying easier.  
 
 | Date | Highlights | Commits |
 |---|---|---|
+| [Dec 30](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-30) | Built and refined a browser-based Linux and DCO practice lab<br><sub>Workshop & Wiki</sub> | 7 |
 | [Dec 27](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-27) | Refined intro copy and cleaned up empty posts on Midnight Run Korea<br><sub>Midnight Run Korea</sub> | 0 |
 | [Dec 23](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-23) | 커밋 4건<br><sub>작업 기록</sub> | 4 |
 | [Dec 22](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-22) | 커밋 10건<br><sub>작업 기록</sub> | 10 |
 | [Dec 21](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-21) | 커밋 13건<br><sub>작업 기록</sub> | 13 |
-| [Dec 14](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-14) | Corrected past work experience details on the GitHub profile.<br><sub>Workshop & Wiki</sub> | 1 |
 
 <sub>Updated automatically every night from my commit history · [full journal →](https://dodo-yong.github.io/Obsidian/journal/?lang=en)</sub>
 <!-- journal:end -->
