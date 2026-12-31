@@ -88,18 +88,18 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 28 – Jan 3: Built a Browser-Based Server Operations Lab** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-28)
-> Created a new practice page for working with Linux directly in a web browser with no installation required.  
-> Completed 12 Linux troubleshooting labs and 4 hardware check labs, and linked reference guides accessible during exercises.  
-> Enabled an entry password and refined the layout with hover definitions for English terms to make studying easier.  
+**Week of Dec 28 – Jan 3: Completed the Browser-Based DCO Lab** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-28)
+> Built the DCO Lab for practicing server operations directly in a web browser without installing extra software, completing its core setup.  
+> Completed 12 Linux troubleshooting scenarios and 4 hardware labs, along with linked study materials, English term definitions, and password-protected access.  
+> Corrected explanation errors based on the presentation review and updated the wiki's project copy records and development board.  
 
 | Date | Highlights | Commits |
 |---|---|---|
-| [Dec 30](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-30) | Built and refined a browser-based Linux and DCO practice lab<br><sub>Workshop & Wiki</sub> | 7 |
+| [Dec 31](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-31) | Refined DCO Lab hardware exercises and landing screen, and organized the wiki<br><sub>DCO Lab, Workshop & Wiki</sub> | 5 |
+| [Dec 30](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-30) | Built a browser-based DCO Linux and hardware practice lab.<br><sub>DCO Lab</sub> | 8 |
 | [Dec 27](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-27) | Refined intro copy and cleaned up empty posts on Midnight Run Korea<br><sub>Midnight Run Korea</sub> | 0 |
 | [Dec 23](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-23) | 커밋 4건<br><sub>작업 기록</sub> | 4 |
 | [Dec 22](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-22) | 커밋 10건<br><sub>작업 기록</sub> | 10 |
-| [Dec 21](https://dodo-yong.github.io/Obsidian/journal/?lang=en#d-2026-12-21) | 커밋 13건<br><sub>작업 기록</sub> | 13 |
 
 <sub>Updated automatically every night from my commit history · [full journal →](https://dodo-yong.github.io/Obsidian/journal/?lang=en)</sub>
 <!-- journal:end -->
