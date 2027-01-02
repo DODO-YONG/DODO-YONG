@@ -88,10 +88,10 @@ Before tech I spent three years in retail management in South Korea, then moved 
 
 ## 📓 Recent work
 <!-- journal:start -->
-**Week of Dec 28 – Jan 3: Completed Browser-Based Linux & Server Lab** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-28)
-> Built and completed DCO Lab from scratch so users can practice Linux and server hardware troubleshooting directly in a web browser.  
-> Added 12 Linux troubleshooting scenarios and 4 server hardware labs, and refined the learning interface with a non-intrusive reference pane and concise definitions for key English terms.  
-> Corrected factual errors from presentation materials across the lab content, and updated Workshop & Wiki with public writing logs and the latest development board status.  
+**Week of Dec 28 – Jan 3: Completed Browser-Based DCO Lab** · [weekly review](https://dodo-yong.github.io/Obsidian/journal/?lang=en#w-2026-12-28)
+> Built and refined the DCO Lab for practicing Linux and server hardware problems directly in a web browser.  
+> Completed 12 Linux troubleshooting scenarios and 4 server hardware labs, paired with an in-lab guide and key English vocabulary definitions.  
+> Applied fixes from fact-checking to the lab materials and updated the wiki records and development board.  
 
 | Date | Highlights | Commits |
 |---|---|---|
